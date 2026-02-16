@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Holland Hall",
+    "department": "Residence Hall",
+    "location": "Near the front entrance of campus off Adventist Boulevard",
+    "hours": "Mon–Fri 8 AM–5 PM",
+    "contact": "256-726-7000"
+  },
+  {
+    "name": "Cunningham Hall",
+    "department": "Administration",
+    "location": "Central campus near the main parking lot",
+    "hours": "Mon–Fri 8 AM–5 PM",
+    "contact": "administration@oakwood.edu"
+  },
+  {
+    "name": "Cooper Complex 2",
+    "department": "Math and Computer Science",
+    "location": "Academic side of campus near Moseley Complex",
+    "hours": "Mon–Fri 9 AM–6 PM",
+    "contact": "macs@oakwood.edu"
+  },
+  {
+    "name": "Eva B. Dykes Library",
+    "department": "Academic Resources",
+    "location": "Center of campus near the quad",
+    "hours": "Mon–Thu 8 AM–10:45 PM",
+    "contact": "library@oakwood.edu"
+  },
+  {
+    "name": "Moran Hall",
+    "department": "English an Foreign Language",
+    "location": "Center campus near the bell tower",
+    "hours": "Mon-Fri:8:00AM-5:0 PM",
+    "contact": "moranhall@oakwood.edu"
+  }
+]
